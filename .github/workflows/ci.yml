@@ -17,9 +17,9 @@ jobs:
         with:
           go-version-file: go.mod
       - name: golangci-lint
-        uses: golangci/golangci-lint-action@v9
+        uses: golangci/golangci-lint-action@v10
         with:
-          version: v2.14
+          version: v2.16
   # test:
   #   name: test
   #   runs-on: ubuntu-latest
